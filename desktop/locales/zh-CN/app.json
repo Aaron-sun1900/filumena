@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "home": "首页",
+    "guide": "写作规范",
+    "workflow": "工作流",
+    "checklist": "交稿检查",
+    "settings": "设置",
+    "about": "关于"
+  },
+  "home": {
+    "title": "欢迎使用 Filumena 桌面客户端",
+    "subtitle": "本仓库原先没有桌面壳；此客户端以仓库内「公众号经典陪读写作规范」为主界面内容，并完成全部界面汉化。",
+    "ctaGuide": "打开写作规范",
+    "ctaSettings": "语言与偏好",
+    "cardGuideTitle": "公众号陪读写作",
+    "cardGuideBody": "按书名 + 大标题 + 三个小标题创作 1800–2000 字长文，强调陪读感与可读性。",
+    "cardLocaleTitle": "简体中文优先",
+    "cardLocaleBody": "默认 zh-CN。菜单、侧栏、按钮、空状态与对话框均走 i18n 词条，可随时切回 English。",
+    "cardOfflineTitle": "本地可读",
+    "cardOfflineBody": "规范文档打包进客户端，无需联网即可查阅与搜索。"
+  },
+  "guide": {
+    "title": "公众号经典陪读写作规范",
+    "intro": "适用于：根据「书名 + 大标题 + 三个小标题」创作公众号长文。目标：尊重原著，但不写成文学论文；有陪读感、情感理解、现实共鸣和可读性，同时避免模板化、说教感和明显的 AI 痕迹。",
+    "sections": {
+      "workflow": "一、固定工作流",
+      "structure": "二、字数结构",
+      "tone": "三、语气与立场",
+      "opening": "四、开头写法",
+      "body": "五、正文三节",
+      "ending": "六、结尾「写在最后」",
+      "ai": "七、去 AI 痕迹",
+      "checklist": "八、交稿前检查清单"
+    },
+    "workflowItems": [
+      "用户提供：书名、大标题、三个小标题",
+      "收到后直接创作，不解释写法，不汇报计划，不反复确认",
+      "交稿前自行完成：原著核对、结构检查、语言检查、AI 痕迹检查、字数统计、节奏检查、结尾检查",
+      "检查无误后，直接提交完整文章"
+    ],
+    "structureHint": "全文控制在 1800—2000 字左右。建议：引言约 250 字；01/02/03 各约 450 字；写在最后约 250 字。",
+    "toneHint": "像懂书的朋友陪读，不作高高在上的评论家；少口号，多具体感受与生活钩子。",
+    "copySection": "复制本节",
+    "openSource": "在仓库中打开源文档",
+    "checklistItems": [
+      "原著核对",
+      "结构检查",
+      "语言检查",
+      "AI 痕迹检查",
+      "字数统计",
+      "节奏检查",
+      "结尾检查"
+    ]
+  },
+  "settings": {
+    "title": "设置",
+    "language": "界面语言",
+    "languageHint": "更改后菜单与界面会立即切换。默认推荐简体中文。",
+    "appearance": "外观",
+    "themeSystem": "跟随系统",
+    "themeLight": "浅色",
+    "themeDark": "深色",
+    "startup": "启动",
+    "openHome": "启动时打开首页",
+    "openGuide": "启动时打开写作规范",
+    "aboutTitle": "关于本客户端",
+    "aboutBody": "Filumena Desktop · Electron + i18next。汉化词条参考开源社区常见 Electron 菜单译法（文件/编辑/视图/窗口/帮助）与桌面 Agent 客户端 i18n 结构。"
+  },
+  "about": {
+    "title": "关于 Filumena",
+    "body": "Filumena 仓库此前仅有文档与 Agent Skills，没有现成桌面客户端。本客户端是面向创作场景的本地桌面壳，默认简体中文，承载写作规范查阅与汉化界面演示。",
+    "repo": "仓库",
+    "localePack": "语言包",
+    "stack": "技术栈"
+  },
+  "status": {
+    "ready": "就绪",
+    "locale": "当前语言：{{lng}}"
+  }
+}

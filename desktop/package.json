@@ -1,0 +1,56 @@
+{
+  "name": "filumena-desktop",
+  "version": "1.0.0",
+  "description": "Filumena 桌面客户端（默认简体中文 zh-CN）",
+  "main": "electron/main.js",
+  "author": "Aaron-sun1900",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "smoke": "electron . --smoke",
+    "pack": "electron-builder --dir",
+    "dist:linux": "electron-builder --linux AppImage deb",
+    "dist:dir": "electron-builder --dir",
+    "verify:i18n": "node scripts/verify-i18n.js"
+  },
+  "build": {
+    "appId": "space.filumena.desktop",
+    "productName": "Filumena",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron/**/*",
+      "locales/**/*",
+      "renderer/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Office"
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "category": "public.app-category.productivity"
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    }
+  },
+  "dependencies": {
+    "i18next": "^25.5.2"
+  },
+  "devDependencies": {
+    "electron": "^37.2.6",
+    "electron-builder": "^26.0.12"
+  }
+}

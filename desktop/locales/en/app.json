@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "home": "Home",
+    "guide": "Writing Guide",
+    "workflow": "Workflow",
+    "checklist": "Checklist",
+    "settings": "Settings",
+    "about": "About"
+  },
+  "home": {
+    "title": "Welcome to Filumena Desktop",
+    "subtitle": "This repository had no desktop shell. This client uses the in-repo WeChat companion-reading writing guide as the primary UI and ships fully localized strings.",
+    "ctaGuide": "Open writing guide",
+    "ctaSettings": "Language & preferences",
+    "cardGuideTitle": "Companion-reading essays",
+    "cardGuideBody": "Write 1,800–2,000 character essays from book title + headline + three subheads, with warmth and readability.",
+    "cardLocaleTitle": "Simplified Chinese first",
+    "cardLocaleBody": "Defaults to zh-CN. Menus, sidebar, buttons, empty states, and dialogs all go through i18n keys; switch back to English anytime.",
+    "cardOfflineTitle": "Works offline",
+    "cardOfflineBody": "The writing guide is bundled so you can browse and search without a network."
+  },
+  "guide": {
+    "title": "WeChat companion-reading writing guide",
+    "intro": "For long-form essays from book title + main headline + three subheads. Respect the source without sounding academic; aim for companion tone, empathy, real-life resonance, and readability—avoid templates, preaching, and obvious AI voice.",
+    "sections": {
+      "workflow": "1. Fixed workflow",
+      "structure": "2. Length structure",
+      "tone": "3. Tone & stance",
+      "opening": "4. Opening",
+      "body": "5. Three body sections",
+      "ending": "6. Closing “written at the end”",
+      "ai": "7. De-AI polish",
+      "checklist": "8. Pre-submit checklist"
+    },
+    "workflowItems": [
+      "User provides: book title, main headline, three subheads",
+      "Write immediately—no process briefing or repeated confirmation",
+      "Before submit: source check, structure, language, AI-trace, word count, pacing, ending",
+      "When checks pass, deliver the full essay"
+    ],
+    "structureHint": "Keep the piece around 1,800–2,000 characters. Suggested split: intro ~250; sections 01/02/03 ~450 each; closing ~250.",
+    "toneHint": "Sound like a friend who knows the book—not a lofty critic. Fewer slogans; more concrete feelings and life hooks.",
+    "copySection": "Copy section",
+    "openSource": "Open source doc in repo",
+    "checklistItems": [
+      "Source check",
+      "Structure check",
+      "Language check",
+      "AI-trace check",
+      "Word count",
+      "Pacing check",
+      "Ending check"
+    ]
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Interface language",
+    "languageHint": "Menus and UI update immediately. Simplified Chinese is the recommended default.",
+    "appearance": "Appearance",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "startup": "Startup",
+    "openHome": "Open Home on launch",
+    "openGuide": "Open Writing Guide on launch",
+    "aboutTitle": "About this client",
+    "aboutBody": "Filumena Desktop · Electron + i18next. Chinese strings follow common open-source Electron menu wording (File/Edit/View/Window/Help) and desktop agent i18n layouts."
+  },
+  "about": {
+    "title": "About Filumena",
+    "body": "The Filumena repo previously had docs and Agent Skills only—no desktop client. This app is a local desktop shell for the writing workflow, defaulting to Simplified Chinese.",
+    "repo": "Repository",
+    "localePack": "Locale packs",
+    "stack": "Stack"
+  },
+  "status": {
+    "ready": "Ready",
+    "locale": "Language: {{lng}}"
+  }
+}
