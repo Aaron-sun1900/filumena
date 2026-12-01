@@ -1,0 +1,18 @@
+{
+  "appName": "Filumena",
+  "tagline": "Writing & companion reading workspace",
+  "loading": "Loading…",
+  "save": "Save",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "close": "Close",
+  "search": "Search",
+  "searchPlaceholder": "Search guides, sections, or keywords…",
+  "noResults": "No matching content",
+  "copied": "Copied to clipboard",
+  "copyFailed": "Copy failed",
+  "offline": "Available offline",
+  "version": "Version {{version}}",
+  "versionLabel": "Version",
+  "defaultLocaleNote": "Default language: Simplified Chinese (zh-CN)"
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:;"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filumena</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app" aria-busy="true">
+      <aside class="sidebar" aria-label="sidebar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">F</div>
+          <div class="brand-text">
+            <div class="brand-name" data-i18n="common:appName">Filumena</div>
+            <div class="brand-tag" data-i18n="common:tagline">创作与陪读工作台</div>
+          </div>
+        </div>
+        <nav class="nav" id="nav">
+          <button type="button" class="nav-item is-active" data-page="home" data-i18n="app:nav.home">首页</button>
+          <button type="button" class="nav-item" data-page="guide" data-i18n="app:nav.guide">写作规范</button>
+          <button type="button" class="nav-item" data-page="settings" data-i18n="app:nav.settings">设置</button>
+          <button type="button" class="nav-item" data-page="about" data-i18n="app:nav.about">关于</button>
+        </nav>
+        <div class="sidebar-foot">
+          <span id="status-ready" data-i18n="app:status.ready">就绪</span>
+          <span id="status-locale"></span>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="search">
+            <label class="sr-only" for="search-input" data-i18n="common:search">搜索</label>
+            <input
+              id="search-input"
+              type="search"
+              data-i18n-placeholder="common:searchPlaceholder"
+              placeholder="搜索规范、章节或关键词…"
+            />
+          </div>
+          <div class="topbar-actions">
+            <span class="pill" data-i18n="common:offline">离线可用</span>
+          </div>
+        </header>
+
+        <section id="page-home" class="page is-visible" data-page-panel="home">
+          <h1 data-i18n="app:home.title">欢迎使用 Filumena 桌面客户端</h1>
+          <p class="lede" data-i18n="app:home.subtitle"></p>
+          <div class="cta-row">
+            <button type="button" class="btn primary" data-go="guide" data-i18n="app:home.ctaGuide">打开写作规范</button>
+            <button type="button" class="btn ghost" data-go="settings" data-i18n="app:home.ctaSettings">语言与偏好</button>
+          </div>
+          <div class="feature-grid">
+            <article>
+              <h2 data-i18n="app:home.cardGuideTitle"></h2>
+              <p data-i18n="app:home.cardGuideBody"></p>
+            </article>
+            <article>
+              <h2 data-i18n="app:home.cardLocaleTitle"></h2>
+              <p data-i18n="app:home.cardLocaleBody"></p>
+            </article>
+            <article>
+              <h2 data-i18n="app:home.cardOfflineTitle"></h2>
+              <p data-i18n="app:home.cardOfflineBody"></p>
+            </article>
+          </div>
+        </section>
+
+        <section id="page-guide" class="page" data-page-panel="guide" hidden>
+          <h1 data-i18n="app:guide.title"></h1>
+          <p class="lede" data-i18n="app:guide.intro"></p>
+
+          <article class="guide-block" data-searchable>
+            <div class="guide-head">
+              <h2 data-i18n="app:guide.sections.workflow"></h2>
+              <button type="button" class="btn tiny" data-copy-block data-i18n="app:guide.copySection">复制本节</button>
+            </div>
+            <ul id="workflow-list"></ul>
+          </article>
+
+          <article class="guide-block" data-searchable>
+            <div class="guide-head">
+              <h2 data-i18n="app:guide.sections.structure"></h2>
+              <button type="button" class="btn tiny" data-copy-block data-i18n="app:guide.copySection">复制本节</button>
+            </div>
+            <p data-i18n="app:guide.structureHint"></p>
+          </article>
+
+          <article class="guide-block" data-searchable>
+            <div class="guide-head">
+              <h2 data-i18n="app:guide.sections.tone"></h2>
+              <button type="button" class="btn tiny" data-copy-block data-i18n="app:guide.copySection">复制本节</button>
+            </div>
+            <p data-i18n="app:guide.toneHint"></p>
+          </article>
+
+          <article class="guide-block" data-searchable>
+            <div class="guide-head">
+              <h2 data-i18n="app:guide.sections.checklist"></h2>
+              <button type="button" class="btn tiny" data-copy-block data-i18n="app:guide.copySection">复制本节</button>
+            </div>
+            <ul class="checklist" id="checklist-list"></ul>
+          </article>
+
+          <p class="muted" id="no-results" hidden data-i18n="common:noResults"></p>
+        </section>
+
+        <section id="page-settings" class="page" data-page-panel="settings" hidden>
+          <h1 data-i18n="app:settings.title"></h1>
+
+          <div class="settings-group">
+            <h2 data-i18n="app:settings.language"></h2>
+            <p class="hint" data-i18n="app:settings.languageHint"></p>
+            <div class="segmented" role="radiogroup" aria-label="language">
+              <button type="button" class="seg" data-locale="zh-CN">简体中文</button>
+              <button type="button" class="seg" data-locale="en">English</button>
+            </div>
+          </div>
+
+          <div class="settings-group">
+            <h2 data-i18n="app:settings.appearance"></h2>
+            <div class="segmented" role="radiogroup" aria-label="theme">
+              <button type="button" class="seg" data-theme="system" data-i18n="app:settings.themeSystem"></button>
+              <button type="button" class="seg" data-theme="light" data-i18n="app:settings.themeLight"></button>
+              <button type="button" class="seg" data-theme="dark" data-i18n="app:settings.themeDark"></button>
+            </div>
+          </div>
+
+          <div class="settings-group">
+            <h2 data-i18n="app:settings.startup"></h2>
+            <div class="segmented" role="radiogroup" aria-label="startup">
+              <button type="button" class="seg" data-startup="home" data-i18n="app:settings.openHome"></button>
+              <button type="button" class="seg" data-startup="guide" data-i18n="app:settings.openGuide"></button>
+            </div>
+          </div>
+
+          <div class="settings-group">
+            <h2 data-i18n="app:settings.aboutTitle"></h2>
+            <p data-i18n="app:settings.aboutBody"></p>
+            <p class="muted" data-i18n="common:defaultLocaleNote"></p>
+          </div>
+        </section>
+
+        <section id="page-about" class="page" data-page-panel="about" hidden>
+          <h1 data-i18n="app:about.title"></h1>
+          <p class="lede" data-i18n="app:about.body"></p>
+          <dl class="meta">
+            <div>
+              <dt data-i18n="app:about.repo"></dt>
+              <dd>Aaron-sun1900/filumena</dd>
+            </div>
+            <div>
+              <dt data-i18n="app:about.localePack"></dt>
+              <dd>desktop/locales/zh-CN · desktop/locales/en</dd>
+            </div>
+            <div>
+              <dt data-i18n="app:about.stack"></dt>
+              <dd>Electron · i18next</dd>
+            </div>
+            <div>
+              <dt data-i18n="common:versionLabel">版本</dt>
+              <dd id="about-version"></dd>
+            </div>
+          </dl>
+        </section>
+      </main>
+    </div>
+    <div id="toast" class="toast" hidden></div>
+    <script src="./i18n.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
